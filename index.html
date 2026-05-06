@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Marketing Alternatives - Index</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        h1 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; }
+        a { color: #0066cc; text-decoration: none; font-size: 1.1em; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Email Marketing Alternatives</h1>
+    <p>Explore the best alternatives for top email marketing tools.</p>
+    <ul id="links"></ul>
+    <script>
+        async function loadLinks() {
+            const response = await fetch('manifest.json');
+            const data = await response.json();
+            const list = document.getElementById('links');
+            data.pages.forEach(page => {
+                const li = document.createElement('li');
+                const a = document.createElement('a');
+                a.href = `${page.slug}.html`;
+                a.textContent = `Alternative to ${page.tool}`;
+                li.appendChild(a);
+                list.appendChild(li);
+            });
+        }
+        loadLinks();
+    </script>
+</body>
+</html>

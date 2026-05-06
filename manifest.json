@@ -1,0 +1,960 @@
+{
+  "niche": "email-marketing-alternatives",
+  "generatedAt": "2026-05-06T21:58:53.711Z",
+  "pricingLastReviewed": "2026-05-01",
+  "totalPages": 50,
+  "topTools": [
+    "Mailchimp",
+    "Klaviyo",
+    "Brevo",
+    "ActiveCampaign",
+    "HubSpot Marketing Hub",
+    "MailerLite",
+    "Constant Contact",
+    "Campaign Monitor",
+    "GetResponse",
+    "Moosend",
+    "Omnisend",
+    "Drip",
+    "Kit",
+    "AWeber",
+    "Benchmark Email",
+    "Customer.io",
+    "Mailjet",
+    "SendPulse",
+    "Elastic Email",
+    "Zoho Campaigns",
+    "iContact",
+    "Keap",
+    "Ontraport",
+    "Salesforce Marketing Cloud Engagement",
+    "Marketing Cloud Account Engagement (Pardot)",
+    "Oracle Eloqua",
+    "Adobe Marketo Engage",
+    "Iterable",
+    "Braze",
+    "CleverTap",
+    "Ortto",
+    "Dotdigital",
+    "Bloomreach Engagement",
+    "Emarsys",
+    "Acoustic Campaign",
+    "Maropost",
+    "Emma",
+    "VerticalResponse",
+    "Sender",
+    "Selzy",
+    "Flodesk",
+    "beehiiv",
+    "Substack",
+    "Ghost(Pro)",
+    "EmailOctopus",
+    "Mailgun",
+    "Twilio SendGrid Marketing Campaigns",
+    "BenchmarkONE",
+    "Freshmarketer",
+    "EngageBay"
+  ],
+  "pages": [
+    {
+      "tool": "Mailchimp",
+      "slug": "mailchimp",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-mailchimp.md",
+      "primaryKeyword": "alternative to mailchimp",
+      "secondaryKeywords": [
+        "mailchimp alternatives",
+        "mailchimp vs competitors",
+        "best mailchimp alternative"
+      ],
+      "alternatives": [
+        "AWeber",
+        "MailerLite",
+        "Selzy",
+        "iContact"
+      ],
+      "pricingSource": "https://mailchimp.com/pricing/"
+    },
+    {
+      "tool": "Klaviyo",
+      "slug": "klaviyo",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-klaviyo.md",
+      "primaryKeyword": "alternative to klaviyo",
+      "secondaryKeywords": [
+        "klaviyo alternatives",
+        "klaviyo vs competitors",
+        "best klaviyo alternative"
+      ],
+      "alternatives": [
+        "Omnisend",
+        "Drip",
+        "ActiveCampaign",
+        "HubSpot Marketing Hub"
+      ],
+      "pricingSource": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "tool": "Brevo",
+      "slug": "brevo",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-brevo.md",
+      "primaryKeyword": "alternative to brevo",
+      "secondaryKeywords": [
+        "brevo alternatives",
+        "brevo vs competitors",
+        "best brevo alternative"
+      ],
+      "alternatives": [
+        "SendPulse",
+        "Sender",
+        "MailerLite",
+        "EmailOctopus"
+      ],
+      "pricingSource": "https://www.brevo.com/pricing/"
+    },
+    {
+      "tool": "ActiveCampaign",
+      "slug": "activecampaign",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-activecampaign.md",
+      "primaryKeyword": "alternative to activecampaign",
+      "secondaryKeywords": [
+        "activecampaign alternatives",
+        "activecampaign vs competitors",
+        "best activecampaign alternative"
+      ],
+      "alternatives": [
+        "GetResponse",
+        "Ortto",
+        "Klaviyo",
+        "HubSpot Marketing Hub"
+      ],
+      "pricingSource": "https://www.activecampaign.com/pricing"
+    },
+    {
+      "tool": "HubSpot Marketing Hub",
+      "slug": "hubspot-marketing-hub",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-hubspot-marketing-hub.md",
+      "primaryKeyword": "alternative to hubspot marketing hub",
+      "secondaryKeywords": [
+        "hubspot marketing hub alternatives",
+        "hubspot marketing hub vs competitors",
+        "best hubspot marketing hub alternative"
+      ],
+      "alternatives": [
+        "EngageBay",
+        "Ontraport",
+        "Zoho Campaigns",
+        "BenchmarkONE"
+      ],
+      "pricingSource": "https://www.hubspot.com/pricing/marketing"
+    },
+    {
+      "tool": "MailerLite",
+      "slug": "mailerlite",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-mailerlite.md",
+      "primaryKeyword": "alternative to mailerlite",
+      "secondaryKeywords": [
+        "mailerlite alternatives",
+        "mailerlite vs competitors",
+        "best mailerlite alternative"
+      ],
+      "alternatives": [
+        "EmailOctopus",
+        "VerticalResponse",
+        "Selzy",
+        "AWeber"
+      ],
+      "pricingSource": "https://www.mailerlite.com/pricing"
+    },
+    {
+      "tool": "Constant Contact",
+      "slug": "constant-contact",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-constant-contact.md",
+      "primaryKeyword": "alternative to constant contact",
+      "secondaryKeywords": [
+        "constant contact alternatives",
+        "constant contact vs competitors",
+        "best constant contact alternative"
+      ],
+      "alternatives": [
+        "Campaign Monitor",
+        "iContact",
+        "AWeber",
+        "Mailchimp"
+      ],
+      "pricingSource": "https://www.constantcontact.com/pricing"
+    },
+    {
+      "tool": "Campaign Monitor",
+      "slug": "campaign-monitor",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-campaign-monitor.md",
+      "primaryKeyword": "alternative to campaign monitor",
+      "secondaryKeywords": [
+        "campaign monitor alternatives",
+        "campaign monitor vs competitors",
+        "best campaign monitor alternative"
+      ],
+      "alternatives": [
+        "Constant Contact",
+        "iContact",
+        "AWeber",
+        "Mailchimp"
+      ],
+      "pricingSource": "https://www.campaignmonitor.com/pricing/"
+    },
+    {
+      "tool": "GetResponse",
+      "slug": "getresponse",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-getresponse.md",
+      "primaryKeyword": "alternative to getresponse",
+      "secondaryKeywords": [
+        "getresponse alternatives",
+        "getresponse vs competitors",
+        "best getresponse alternative"
+      ],
+      "alternatives": [
+        "ActiveCampaign",
+        "Moosend",
+        "iContact",
+        "Mailchimp"
+      ],
+      "pricingSource": "https://www.getresponse.com/pricing"
+    },
+    {
+      "tool": "Moosend",
+      "slug": "moosend",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-moosend.md",
+      "primaryKeyword": "alternative to moosend",
+      "secondaryKeywords": [
+        "moosend alternatives",
+        "moosend vs competitors",
+        "best moosend alternative"
+      ],
+      "alternatives": [
+        "iContact",
+        "MailerLite",
+        "VerticalResponse",
+        "Selzy"
+      ],
+      "pricingSource": "https://moosend.com/pricing/"
+    },
+    {
+      "tool": "Omnisend",
+      "slug": "omnisend",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-omnisend.md",
+      "primaryKeyword": "alternative to omnisend",
+      "secondaryKeywords": [
+        "omnisend alternatives",
+        "omnisend vs competitors",
+        "best omnisend alternative"
+      ],
+      "alternatives": [
+        "Klaviyo",
+        "Drip",
+        "Sender",
+        "Zoho Campaigns"
+      ],
+      "pricingSource": "https://www.omnisend.com/pricing/"
+    },
+    {
+      "tool": "Drip",
+      "slug": "drip",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-drip.md",
+      "primaryKeyword": "alternative to drip",
+      "secondaryKeywords": [
+        "drip alternatives",
+        "drip vs competitors",
+        "best drip alternative"
+      ],
+      "alternatives": [
+        "Klaviyo",
+        "Omnisend",
+        "Maropost",
+        "ActiveCampaign"
+      ],
+      "pricingSource": "https://www.drip.com/pricing"
+    },
+    {
+      "tool": "Kit",
+      "slug": "kit",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-kit.md",
+      "primaryKeyword": "alternative to kit",
+      "secondaryKeywords": [
+        "kit alternatives",
+        "kit vs competitors",
+        "best kit alternative"
+      ],
+      "alternatives": [
+        "Flodesk",
+        "Substack",
+        "Ghost(Pro)",
+        "beehiiv"
+      ],
+      "pricingSource": "https://kit.com/pricing"
+    },
+    {
+      "tool": "AWeber",
+      "slug": "aweber",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-aweber.md",
+      "primaryKeyword": "alternative to aweber",
+      "secondaryKeywords": [
+        "aweber alternatives",
+        "aweber vs competitors",
+        "best aweber alternative"
+      ],
+      "alternatives": [
+        "Mailchimp",
+        "MailerLite",
+        "Selzy",
+        "iContact"
+      ],
+      "pricingSource": "https://www.aweber.com/pricing.htm"
+    },
+    {
+      "tool": "Benchmark Email",
+      "slug": "benchmark-email",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-benchmark-email.md",
+      "primaryKeyword": "alternative to benchmark email",
+      "secondaryKeywords": [
+        "benchmark email alternatives",
+        "benchmark email vs competitors",
+        "best benchmark email alternative"
+      ],
+      "alternatives": [
+        "VerticalResponse",
+        "MailerLite",
+        "Mailchimp",
+        "AWeber"
+      ],
+      "pricingSource": "https://www.benchmarkemail.com/pricing/"
+    },
+    {
+      "tool": "Customer.io",
+      "slug": "customer-io",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-customer-io.md",
+      "primaryKeyword": "alternative to customer.io",
+      "secondaryKeywords": [
+        "customer.io alternatives",
+        "customer.io vs competitors",
+        "best customer.io alternative"
+      ],
+      "alternatives": [
+        "Iterable",
+        "Braze",
+        "Salesforce Marketing Cloud Engagement",
+        "CleverTap"
+      ],
+      "pricingSource": "https://customer.io/pricing"
+    },
+    {
+      "tool": "Mailjet",
+      "slug": "mailjet",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-mailjet.md",
+      "primaryKeyword": "alternative to mailjet",
+      "secondaryKeywords": [
+        "mailjet alternatives",
+        "mailjet vs competitors",
+        "best mailjet alternative"
+      ],
+      "alternatives": [
+        "Elastic Email",
+        "Twilio SendGrid Marketing Campaigns",
+        "Mailgun",
+        "Mailchimp"
+      ],
+      "pricingSource": "https://www.mailjet.com/pricing/"
+    },
+    {
+      "tool": "SendPulse",
+      "slug": "sendpulse",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-sendpulse.md",
+      "primaryKeyword": "alternative to sendpulse",
+      "secondaryKeywords": [
+        "sendpulse alternatives",
+        "sendpulse vs competitors",
+        "best sendpulse alternative"
+      ],
+      "alternatives": [
+        "Brevo",
+        "Sender",
+        "MailerLite",
+        "Selzy"
+      ],
+      "pricingSource": "https://sendpulse.com/pricing"
+    },
+    {
+      "tool": "Elastic Email",
+      "slug": "elastic-email",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-elastic-email.md",
+      "primaryKeyword": "alternative to elastic email",
+      "secondaryKeywords": [
+        "elastic email alternatives",
+        "elastic email vs competitors",
+        "best elastic email alternative"
+      ],
+      "alternatives": [
+        "Twilio SendGrid Marketing Campaigns",
+        "Mailjet",
+        "Mailgun",
+        "GetResponse"
+      ],
+      "pricingSource": "https://elasticemail.com/pricing"
+    },
+    {
+      "tool": "Zoho Campaigns",
+      "slug": "zoho-campaigns",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-zoho-campaigns.md",
+      "primaryKeyword": "alternative to zoho campaigns",
+      "secondaryKeywords": [
+        "zoho campaigns alternatives",
+        "zoho campaigns vs competitors",
+        "best zoho campaigns alternative"
+      ],
+      "alternatives": [
+        "EngageBay",
+        "Freshmarketer",
+        "HubSpot Marketing Hub",
+        "Ontraport"
+      ],
+      "pricingSource": "https://www.zoho.com/campaigns/pricing.html"
+    },
+    {
+      "tool": "iContact",
+      "slug": "icontact",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-icontact.md",
+      "primaryKeyword": "alternative to icontact",
+      "secondaryKeywords": [
+        "icontact alternatives",
+        "icontact vs competitors",
+        "best icontact alternative"
+      ],
+      "alternatives": [
+        "MailerLite",
+        "Selzy",
+        "AWeber",
+        "Mailchimp"
+      ],
+      "pricingSource": "https://www.icontact.com/pricing"
+    },
+    {
+      "tool": "Keap",
+      "slug": "keap",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-keap.md",
+      "primaryKeyword": "alternative to keap",
+      "secondaryKeywords": [
+        "keap alternatives",
+        "keap vs competitors",
+        "best keap alternative"
+      ],
+      "alternatives": [
+        "Ontraport",
+        "BenchmarkONE",
+        "EngageBay",
+        "HubSpot Marketing Hub"
+      ],
+      "pricingSource": "https://keap.com/pricing"
+    },
+    {
+      "tool": "Ontraport",
+      "slug": "ontraport",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-ontraport.md",
+      "primaryKeyword": "alternative to ontraport",
+      "secondaryKeywords": [
+        "ontraport alternatives",
+        "ontraport vs competitors",
+        "best ontraport alternative"
+      ],
+      "alternatives": [
+        "HubSpot Marketing Hub",
+        "EngageBay",
+        "Keap",
+        "BenchmarkONE"
+      ],
+      "pricingSource": "https://ontraport.com/pricing"
+    },
+    {
+      "tool": "Salesforce Marketing Cloud Engagement",
+      "slug": "salesforce-marketing-cloud-engagement",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-salesforce-marketing-cloud-engagement.md",
+      "primaryKeyword": "alternative to salesforce marketing cloud engagement",
+      "secondaryKeywords": [
+        "salesforce marketing cloud engagement alternatives",
+        "salesforce marketing cloud engagement vs competitors",
+        "best salesforce marketing cloud engagement alternative"
+      ],
+      "alternatives": [
+        "Iterable",
+        "Braze",
+        "CleverTap",
+        "Adobe Marketo Engage"
+      ],
+      "pricingSource": "https://www.salesforce.com/products/marketing-cloud/overview/"
+    },
+    {
+      "tool": "Marketing Cloud Account Engagement (Pardot)",
+      "slug": "pardot",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-pardot.md",
+      "primaryKeyword": "alternative to marketing cloud account engagement (pardot)",
+      "secondaryKeywords": [
+        "marketing cloud account engagement (pardot) alternatives",
+        "marketing cloud account engagement (pardot) vs competitors",
+        "best marketing cloud account engagement (pardot) alternative"
+      ],
+      "alternatives": [
+        "Oracle Eloqua",
+        "Adobe Marketo Engage",
+        "Dotdigital",
+        "Acoustic Campaign"
+      ],
+      "pricingSource": "https://www.salesforce.com/products/marketing-cloud/account-engagement/"
+    },
+    {
+      "tool": "Oracle Eloqua",
+      "slug": "oracle-eloqua",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-oracle-eloqua.md",
+      "primaryKeyword": "alternative to oracle eloqua",
+      "secondaryKeywords": [
+        "oracle eloqua alternatives",
+        "oracle eloqua vs competitors",
+        "best oracle eloqua alternative"
+      ],
+      "alternatives": [
+        "Marketing Cloud Account Engagement (Pardot)",
+        "Adobe Marketo Engage",
+        "Acoustic Campaign",
+        "Maropost"
+      ],
+      "pricingSource": "https://www.oracle.com/cx/marketing/automation/"
+    },
+    {
+      "tool": "Adobe Marketo Engage",
+      "slug": "adobe-marketo-engage",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-adobe-marketo-engage.md",
+      "primaryKeyword": "alternative to adobe marketo engage",
+      "secondaryKeywords": [
+        "adobe marketo engage alternatives",
+        "adobe marketo engage vs competitors",
+        "best adobe marketo engage alternative"
+      ],
+      "alternatives": [
+        "Oracle Eloqua",
+        "Salesforce Marketing Cloud Engagement",
+        "Marketing Cloud Account Engagement (Pardot)",
+        "Iterable"
+      ],
+      "pricingSource": "https://business.adobe.com/products/marketo/pricing.html"
+    },
+    {
+      "tool": "Iterable",
+      "slug": "iterable",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-iterable.md",
+      "primaryKeyword": "alternative to iterable",
+      "secondaryKeywords": [
+        "iterable alternatives",
+        "iterable vs competitors",
+        "best iterable alternative"
+      ],
+      "alternatives": [
+        "Salesforce Marketing Cloud Engagement",
+        "Braze",
+        "CleverTap",
+        "Acoustic Campaign"
+      ],
+      "pricingSource": "https://iterable.com/platform/"
+    },
+    {
+      "tool": "Braze",
+      "slug": "braze",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-braze.md",
+      "primaryKeyword": "alternative to braze",
+      "secondaryKeywords": [
+        "braze alternatives",
+        "braze vs competitors",
+        "best braze alternative"
+      ],
+      "alternatives": [
+        "Salesforce Marketing Cloud Engagement",
+        "Iterable",
+        "CleverTap",
+        "Adobe Marketo Engage"
+      ],
+      "pricingSource": "https://www.braze.com/product"
+    },
+    {
+      "tool": "CleverTap",
+      "slug": "clevertap",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-clevertap.md",
+      "primaryKeyword": "alternative to clevertap",
+      "secondaryKeywords": [
+        "clevertap alternatives",
+        "clevertap vs competitors",
+        "best clevertap alternative"
+      ],
+      "alternatives": [
+        "Salesforce Marketing Cloud Engagement",
+        "Braze",
+        "Iterable",
+        "Adobe Marketo Engage"
+      ],
+      "pricingSource": "https://clevertap.com/pricing/"
+    },
+    {
+      "tool": "Ortto",
+      "slug": "ortto",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-ortto.md",
+      "primaryKeyword": "alternative to ortto",
+      "secondaryKeywords": [
+        "ortto alternatives",
+        "ortto vs competitors",
+        "best ortto alternative"
+      ],
+      "alternatives": [
+        "ActiveCampaign",
+        "CleverTap",
+        "Salesforce Marketing Cloud Engagement",
+        "Braze"
+      ],
+      "pricingSource": "https://ortto.com/pricing/"
+    },
+    {
+      "tool": "Dotdigital",
+      "slug": "dotdigital",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-dotdigital.md",
+      "primaryKeyword": "alternative to dotdigital",
+      "secondaryKeywords": [
+        "dotdigital alternatives",
+        "dotdigital vs competitors",
+        "best dotdigital alternative"
+      ],
+      "alternatives": [
+        "Bloomreach Engagement",
+        "Emarsys",
+        "Maropost",
+        "Salesforce Marketing Cloud Engagement"
+      ],
+      "pricingSource": "https://dotdigital.com/pricing/"
+    },
+    {
+      "tool": "Bloomreach Engagement",
+      "slug": "bloomreach-engagement",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-bloomreach-engagement.md",
+      "primaryKeyword": "alternative to bloomreach engagement",
+      "secondaryKeywords": [
+        "bloomreach engagement alternatives",
+        "bloomreach engagement vs competitors",
+        "best bloomreach engagement alternative"
+      ],
+      "alternatives": [
+        "Emarsys",
+        "Salesforce Marketing Cloud Engagement",
+        "Dotdigital",
+        "Maropost"
+      ],
+      "pricingSource": "https://www.bloomreach.com/en/products/engagement"
+    },
+    {
+      "tool": "Emarsys",
+      "slug": "emarsys",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-emarsys.md",
+      "primaryKeyword": "alternative to emarsys",
+      "secondaryKeywords": [
+        "emarsys alternatives",
+        "emarsys vs competitors",
+        "best emarsys alternative"
+      ],
+      "alternatives": [
+        "Bloomreach Engagement",
+        "Salesforce Marketing Cloud Engagement",
+        "Dotdigital",
+        "Maropost"
+      ],
+      "pricingSource": "https://emarsys.com/platform/"
+    },
+    {
+      "tool": "Acoustic Campaign",
+      "slug": "acoustic-campaign",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-acoustic-campaign.md",
+      "primaryKeyword": "alternative to acoustic campaign",
+      "secondaryKeywords": [
+        "acoustic campaign alternatives",
+        "acoustic campaign vs competitors",
+        "best acoustic campaign alternative"
+      ],
+      "alternatives": [
+        "Oracle Eloqua",
+        "Iterable",
+        "Maropost",
+        "Salesforce Marketing Cloud Engagement"
+      ],
+      "pricingSource": "https://acoustic.com/campaign/"
+    },
+    {
+      "tool": "Maropost",
+      "slug": "maropost",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-maropost.md",
+      "primaryKeyword": "alternative to maropost",
+      "secondaryKeywords": [
+        "maropost alternatives",
+        "maropost vs competitors",
+        "best maropost alternative"
+      ],
+      "alternatives": [
+        "Salesforce Marketing Cloud Engagement",
+        "Oracle Eloqua",
+        "Iterable",
+        "Dotdigital"
+      ],
+      "pricingSource": "https://www.maropost.com/platform/marketing-cloud/"
+    },
+    {
+      "tool": "Emma",
+      "slug": "emma",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-emma.md",
+      "primaryKeyword": "alternative to emma",
+      "secondaryKeywords": [
+        "emma alternatives",
+        "emma vs competitors",
+        "best emma alternative"
+      ],
+      "alternatives": [
+        "Constant Contact",
+        "Campaign Monitor",
+        "Moosend",
+        "iContact"
+      ],
+      "pricingSource": "https://myemma.com/pricing"
+    },
+    {
+      "tool": "VerticalResponse",
+      "slug": "verticalresponse",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-verticalresponse.md",
+      "primaryKeyword": "alternative to verticalresponse",
+      "secondaryKeywords": [
+        "verticalresponse alternatives",
+        "verticalresponse vs competitors",
+        "best verticalresponse alternative"
+      ],
+      "alternatives": [
+        "MailerLite",
+        "Benchmark Email",
+        "AWeber",
+        "Mailchimp"
+      ],
+      "pricingSource": "https://www.verticalresponse.com/pricing/"
+    },
+    {
+      "tool": "Sender",
+      "slug": "sender",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-sender.md",
+      "primaryKeyword": "alternative to sender",
+      "secondaryKeywords": [
+        "sender alternatives",
+        "sender vs competitors",
+        "best sender alternative"
+      ],
+      "alternatives": [
+        "Brevo",
+        "MailerLite",
+        "EmailOctopus",
+        "VerticalResponse"
+      ],
+      "pricingSource": "https://www.sender.net/pricing/"
+    },
+    {
+      "tool": "Selzy",
+      "slug": "selzy",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-selzy.md",
+      "primaryKeyword": "alternative to selzy",
+      "secondaryKeywords": [
+        "selzy alternatives",
+        "selzy vs competitors",
+        "best selzy alternative"
+      ],
+      "alternatives": [
+        "MailerLite",
+        "AWeber",
+        "Mailchimp",
+        "iContact"
+      ],
+      "pricingSource": "https://selzy.com/en/pricing/"
+    },
+    {
+      "tool": "Flodesk",
+      "slug": "flodesk",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-flodesk.md",
+      "primaryKeyword": "alternative to flodesk",
+      "secondaryKeywords": [
+        "flodesk alternatives",
+        "flodesk vs competitors",
+        "best flodesk alternative"
+      ],
+      "alternatives": [
+        "Kit",
+        "beehiiv",
+        "Ghost(Pro)",
+        "Substack"
+      ],
+      "pricingSource": "https://flodesk.com/pricing"
+    },
+    {
+      "tool": "beehiiv",
+      "slug": "beehiiv",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-beehiiv.md",
+      "primaryKeyword": "alternative to beehiiv",
+      "secondaryKeywords": [
+        "beehiiv alternatives",
+        "beehiiv vs competitors",
+        "best beehiiv alternative"
+      ],
+      "alternatives": [
+        "Substack",
+        "Flodesk",
+        "Kit",
+        "Ghost(Pro)"
+      ],
+      "pricingSource": "https://www.beehiiv.com/pricing"
+    },
+    {
+      "tool": "Substack",
+      "slug": "substack",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-substack.md",
+      "primaryKeyword": "alternative to substack",
+      "secondaryKeywords": [
+        "substack alternatives",
+        "substack vs competitors",
+        "best substack alternative"
+      ],
+      "alternatives": [
+        "beehiiv",
+        "Kit",
+        "Ghost(Pro)",
+        "Flodesk"
+      ],
+      "pricingSource": "https://substack.com"
+    },
+    {
+      "tool": "Ghost(Pro)",
+      "slug": "ghost-pro",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-ghost-pro.md",
+      "primaryKeyword": "alternative to ghost(pro)",
+      "secondaryKeywords": [
+        "ghost(pro) alternatives",
+        "ghost(pro) vs competitors",
+        "best ghost(pro) alternative"
+      ],
+      "alternatives": [
+        "Kit",
+        "Substack",
+        "Flodesk",
+        "beehiiv"
+      ],
+      "pricingSource": "https://ghost.org/pricing/"
+    },
+    {
+      "tool": "EmailOctopus",
+      "slug": "emailoctopus",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-emailoctopus.md",
+      "primaryKeyword": "alternative to emailoctopus",
+      "secondaryKeywords": [
+        "emailoctopus alternatives",
+        "emailoctopus vs competitors",
+        "best emailoctopus alternative"
+      ],
+      "alternatives": [
+        "MailerLite",
+        "Sender",
+        "VerticalResponse",
+        "Selzy"
+      ],
+      "pricingSource": "https://emailoctopus.com/pricing"
+    },
+    {
+      "tool": "Mailgun",
+      "slug": "mailgun",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-mailgun.md",
+      "primaryKeyword": "alternative to mailgun",
+      "secondaryKeywords": [
+        "mailgun alternatives",
+        "mailgun vs competitors",
+        "best mailgun alternative"
+      ],
+      "alternatives": [
+        "Twilio SendGrid Marketing Campaigns",
+        "Elastic Email",
+        "Mailjet",
+        "Freshmarketer"
+      ],
+      "pricingSource": "https://www.mailgun.com/pricing/"
+    },
+    {
+      "tool": "Twilio SendGrid Marketing Campaigns",
+      "slug": "twilio-sendgrid-marketing-campaigns",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-twilio-sendgrid-marketing-campaigns.md",
+      "primaryKeyword": "alternative to twilio sendgrid marketing campaigns",
+      "secondaryKeywords": [
+        "twilio sendgrid marketing campaigns alternatives",
+        "twilio sendgrid marketing campaigns vs competitors",
+        "best twilio sendgrid marketing campaigns alternative"
+      ],
+      "alternatives": [
+        "Elastic Email",
+        "Mailjet",
+        "Mailgun",
+        "Brevo"
+      ],
+      "pricingSource": "https://sendgrid.com/pricing/"
+    },
+    {
+      "tool": "BenchmarkONE",
+      "slug": "benchmarkone",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-benchmarkone.md",
+      "primaryKeyword": "alternative to benchmarkone",
+      "secondaryKeywords": [
+        "benchmarkone alternatives",
+        "benchmarkone vs competitors",
+        "best benchmarkone alternative"
+      ],
+      "alternatives": [
+        "EngageBay",
+        "Keap",
+        "HubSpot Marketing Hub",
+        "Ontraport"
+      ],
+      "pricingSource": "https://www.benchmarkone.com/pricing/"
+    },
+    {
+      "tool": "Freshmarketer",
+      "slug": "freshmarketer",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-freshmarketer.md",
+      "primaryKeyword": "alternative to freshmarketer",
+      "secondaryKeywords": [
+        "freshmarketer alternatives",
+        "freshmarketer vs competitors",
+        "best freshmarketer alternative"
+      ],
+      "alternatives": [
+        "Zoho Campaigns",
+        "HubSpot Marketing Hub",
+        "EngageBay",
+        "Ontraport"
+      ],
+      "pricingSource": "https://www.freshworks.com/marketing-automation-software/pricing/"
+    },
+    {
+      "tool": "EngageBay",
+      "slug": "engagebay",
+      "file": "pSEO/email-marketing-alternatives/alternative-to-engagebay.md",
+      "primaryKeyword": "alternative to engagebay",
+      "secondaryKeywords": [
+        "engagebay alternatives",
+        "engagebay vs competitors",
+        "best engagebay alternative"
+      ],
+      "alternatives": [
+        "HubSpot Marketing Hub",
+        "Ontraport",
+        "BenchmarkONE",
+        "Keap"
+      ],
+      "pricingSource": "https://www.engagebay.com/pricing/all-in-one"
+    }
+  ]
+}
